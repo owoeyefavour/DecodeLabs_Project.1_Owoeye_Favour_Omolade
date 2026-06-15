@@ -3,7 +3,7 @@
 ## Project Overview
 
 * This project was carried out during the DecodeLabs Data Analytics Internship Program and it focused on the cleaning and preparation of an e-commerce sales dataset using the Excel tool. The dataset contained 1200 rows and 14 columns which have transaction records. The purpose of the cleaning process was to improve data quality and prepare the dataset for exploratory data analysis.
----
+
 
 ## Objectives
 
@@ -11,7 +11,7 @@
 * To handle missing records
 * To ensure appropriate data types
 * To prepare dataset for analysis and visualization
----
+
 
 ## Dataset Columns
 
@@ -29,7 +29,7 @@
 * CouponCode
 * ReferralSource
 * TotalPrice
----
+  
 
 ## Tools Used
 
@@ -37,7 +37,7 @@
 * Remove Duplicates
 * Find and Replace
 * Data Formatting Tools
----
+  
 
 ## Cleaning Processes Performed
 
@@ -45,7 +45,7 @@
 * Handled missing records in the CouponCode column with the use of "find and replace" tool; 309 replacements were made using "UNKNOWN"
 * Standardized data types
 * Validation checks
----
+  
 
 ## Skills Demonstrated
 
@@ -53,19 +53,19 @@
 * Data Preparation
 * Data Validation
 * Spreadsheet Management
----
+  
 
 ## Conclusion
 
 * The dataset was cleaned and prepared for exploratory data analysis. The cleaned dataset showed good data quality and ensured accurate analytical results in subsequent analysis stages.
----
+
 
 ## About the Analyst
 
 * Owoeye Favour Omolade is a Food Science graduate and Academic Research Writer transitioning into the field of Data Analytics. With a strong background in research, data interpretation, and analytical thinking, she is developing expertise in data cleaning, analysis, visualization, and business intelligence.
 
 * This project was completed as part of the DecodeLabs Data Analytics Internship Program.
----
+  
 
 ## Screenshots
 
